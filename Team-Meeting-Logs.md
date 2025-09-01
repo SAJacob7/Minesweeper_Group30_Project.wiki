@@ -26,7 +26,7 @@
 **_Objective_:** Continue working on Project 1: Minesweeper System Development. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 
-**_Tickets Assigned:**  <br />
+**Tickets Assigned:**  <br />
 
 * Anna: 
 * Kusuma: 
@@ -34,7 +34,7 @@
 * Nimra:
 * Sophia: <br/>
 
-** _Tickets Worked On_:** <br />
+**_Tickets Worked On_:** <br />
 
 **_Summary_:** <br />
 
