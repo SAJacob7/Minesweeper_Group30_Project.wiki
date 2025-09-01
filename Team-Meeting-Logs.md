@@ -5,11 +5,13 @@
 **_Objective_:** Discuss and assign tasks for Project 1: Minesweeper System Development. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 **_Tickets Assigned:**  <br />
+
 *Anna: 
 * Kusuma: 
 * Nikka:
 * Nimra:
 * Sophia: <br/>
+
 ** _Tickets Worked On_:** <br />
 *
 **_Summary_:** <br />
@@ -23,6 +25,7 @@
 **_Objective_:** Continue working on Project 1: Minesweeper System Development. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 **_Tickets Assigned:**  <br />
+
 *Anna: 
 * Kusuma: 
 * Nikka:
