@@ -6,7 +6,7 @@
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 **_Tickets Assigned:**  <br />
 
-*Anna: 
+* Anna: 
 * Kusuma: 
 * Nikka:
 * Nimra:
@@ -26,11 +26,12 @@
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 **_Tickets Assigned:**  <br />
 
-*Anna: 
+* Anna: 
 * Kusuma: 
 * Nikka:
 * Nimra:
 * Sophia: <br/>
+
 ** _Tickets Worked On_:** <br />
 *
 **_Summary_:** <br />
