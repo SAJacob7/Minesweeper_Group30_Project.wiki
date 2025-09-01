@@ -14,9 +14,9 @@
 
 ** _Tickets Worked On_:** <br />
 *
-**_Summary_:** <br />
+** _Summary_:** <br />
 *
-**_Follow-Up Actions_:**<br />
+** _Follow-Up Actions_:**<br />
 
 # Team Meeting 09.01
 **_Date_:** August 01, 2025 <br />
