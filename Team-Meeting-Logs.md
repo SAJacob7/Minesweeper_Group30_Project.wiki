@@ -73,6 +73,8 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
   * In #29: I implemented flag functionality by allowing right-click to toggle a flag on a covered cell. The number of flags is limited to the total number of bombs and flagged cells cannot be covered until unflagged. In #38: I added a logic so that when the game ends, the bombs and flags are revealed appropriately. Correctly placed flags reveal bombs, while the incorrect flags are unflagged and display the "CellNoBomb" image.
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b>
 * Sophia: 
   * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24 
   * I created the page for users to be able to input the number of bombs they want to generate, reveal the bombs when game is over, added more UI updates such as sound and the retry button, cleaned code, created the "You Win" page, fixed the bug so that the flag count is always shown.
@@ -91,4 +93,4 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 
 **_Summary_:** <br />
 
-**_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 4. <br />
+**_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 04. <br />
