@@ -14,10 +14,10 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Estimated Person-Hours:<b> 2 hours
   * Actual Person-Hours:<b>  2 hours
 * Kusuma: 
-  * Tickets Worked On:
-  *
-  * Estimated Person-Hours:<b>  
-  * Actual Person-Hours:<b>  
+  * Tickets Worked On:https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/18 (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-gameClass), Game Class Integration (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/ksuma-gameClassIntegration)
+  * I implemented the board for the Minesweeper game. I created the layout for the board, added t he clicking feature, and also added additional UI elements. I also integrated all of the other function's into the Game Class code.
+  * Estimated Person-Hours:<b> 2 Hours
+  * Actual Person-Hours:<b> 5 Hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/19
   * I created the settings.py file for game configuration, including loading assets, UI colors, grid sizing, and display settings. 
