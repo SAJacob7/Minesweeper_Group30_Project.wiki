@@ -35,8 +35,7 @@
 * Kusuma: 
 * Nikka:
 * Nimra:
-* Sophia: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34 and this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24. I created the page for users to be able to input the number of bombs they want to generate, reveal the bombs when game is over, added more UI updates such as sound and the retry button, cleaned code, created the "You Win" page, fixed the bug so that the flag count is always shown.
- <br/>
+* Sophia: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34 and this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24. I created the page for users to be able to input the number of bombs they want to generate, reveal the bombs when game is over, added more UI updates such as sound and the retry button, cleaned code, created the "You Win" page, fixed the bug so that the flag count is always shown. <br/>
 <b>Estimated Person-Hours<b>: 6 hours <br/>
 <b>Actual Person-Hours:<b> 8 hours
 <br/>
