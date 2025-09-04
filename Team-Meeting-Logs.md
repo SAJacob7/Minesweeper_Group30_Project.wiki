@@ -14,9 +14,9 @@
   * Actual Person-Hours:<b>  2 hours
 * Kusuma: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/18 (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-gameClass), Game Class Integration (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/ksuma-gameClassIntegration)
-  * I implemented the board for the Minesweeper game. I created the layout for the board, added t he clicking feature, and also added additional UI elements. I also integrated all of the other function's into the Game Class code.
-  * Estimated Person-Hours:<b> 2 Hours
-  * Actual Person-Hours:<b> 5 Hours
+  * I implemented the board for the Minesweeper game. I created the layout for the board, added the clicking feature, and also added additional UI elements. I also integrated all of the other function's into the Game Class code.
+  * Estimated Person-Hours:<b> 2 hours
+  * Actual Person-Hours:<b> 5 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/19
   * I created the settings.py file for game configuration, including loading assets, UI colors, grid sizing, and display settings. 
@@ -25,8 +25,8 @@
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
   * I implemented the Grid class with Cell objects to build and display the board.
-  * Estimated Person-Hours:<b> 2 Hours 
-  * Actual Person-Hours:<b> 1 Hour
+  * Estimated Person-Hours:<b> 2 hours 
+  * Actual Person-Hours:<b> 1 hour
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
   * I created the unique/random bomb generation for the game. When the game starts, the bombs will be placed randomly. In parallel, I also worked on the UI for this game, such as creating the front page. Once everyone had completed their code and tickets, I helped with the integration of everyone's code. <br/>
@@ -63,8 +63,8 @@
 * Kusuma: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/28, https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-adding-retry-game
   *  * I designed and created the first click feature which ensured that the user's first click was a safe Click. I designed logic that would randomly generate the bombs after the user has clicked on a cell. The numbers would also get generated after the bombs were generated. Additionally, I ensured that no bomb was created/ generated in the cell where user clicked on. I integrated all of the recursive click changes and other UI components related to the game over screen into the Click First code. I also started the initial retry button screen to help with smooth user interface. Initially the correct number of bombs were not getting generated, I resolved this issue in this ticket. I also refactored/cleaned some code.
-  * Estimated Person-Hours:<b> 5 Hours 
-  * Actual Person-Hours:<b>  6 Hours
+  * Estimated Person-Hours:<b> 5 hours 
+  * Actual Person-Hours:<b>  6 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/27, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/3
   * I created the "Game Over" page and implemented the map recursion feature so non-bomb adjacent cells are revealed on the grid. 
@@ -73,8 +73,8 @@
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
   * In #29: I implemented flag functionality by allowing right-click to toggle a flag on a covered cell. The number of flags is limited to the total number of bombs and flagged cells cannot be covered until unflagged. In #38: I added a logic so that when the game ends, the bombs and flags are revealed appropriately. Correctly placed flags reveal bombs, while the incorrect flags are unflagged and display the "CellNoBomb" image.
-  * Estimated Person-Hours:<b> 3 Hours
-  * Actual Person-Hours:<b> 5 Hours
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 5 hours
 * Sophia: 
   * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/48
   * First, I created the UI and the functionality for users to input the number of bombs they wanted to generate. This will give them the freedom to choose the difficulty of the game from 10 - 20 bombs.
