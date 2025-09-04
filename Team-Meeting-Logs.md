@@ -10,12 +10,16 @@
 * Anna: 
 * Kusuma: 
 * Nikka:
-* Nimra: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21. I implemented the Grid class with Cell objects to build and display the board.
+* Nimra: 
+  * Ticket Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
+  * I implemented the Grid class with Cell objects to build and display the board.
+  * Estimated Person-Hours:
+  * Actaul Person-Hours:
 * Sophia: 
-  * Ticket Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22.
+  * Ticket Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
   * I created the unique/random bomb generation while also working on the UI for this game, such as creating the front page. I also helped with the integration of everyone's code once each person had finished their ticket. <br/>
-  * Estimated Person-Hours<b>: 4 hours <br/>
-  * Actual Person-Hours:<b> 4 hours
+  * Estimated Person-Hours:<b> 4 hours <br/>
+  * Actual Person-Hours:<b> 4 hours <br/>
 <br/>
 
 **_Tickets Worked On_:** <br />
