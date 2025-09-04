@@ -30,7 +30,7 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Actual Person-Hours:<b>  
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
-  * I created the unique/random bomb generation while also working on the UI for this game, such as creating the front page. I also helped with the integration of everyone's code once each person had finished their ticket. <br/>
+  * I created the unique/random bomb generation for the game. When the game starts, the bombs will be placed randomly. In parallel, I also worked on the UI for this game, such as creating the front page. Once everyone had completed their code and tickets, I helped with the integration of everyone's code. <br/>
   * Estimated Person-Hours:<b> 4 hours
   * Actual Person-Hours:<b> 4 hours
 <br/>
@@ -78,7 +78,11 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Actual Person-Hours:<b>
 * Sophia: 
   * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/48
-  * I created the page for users to be able to input the number of bombs they want to generate, reveal the bombs when game is over, added more UI updates such as sound and the retry button, cleaned code, created the "You Win" page, fixed the bug so that the flag count is always shown.
+  * First, I created the UI and the functionality for users to input the number of bombs they wanted to generate. This will give them the freedom to choose the difficulty of the game from 10 - 20 bombs.
+  * Then, I worked on revealing all the bombs when game is lost when the user clicks on a bomb cell.
+  * I added more UI updates such as sound and the retry button.
+  * I also created the "You Win" page and logic so that when the user clicks on all non-bomb cells, they win and it shows them as such.
+  * I fixed the bug so that the flag count is always shown in the HUD. Then, I worked on integrating our team's code and cleaning it up.
   * Estimated Person-Hours:<b> 6 hours
   * Actual Person-Hours:<b> 8 hours
 
