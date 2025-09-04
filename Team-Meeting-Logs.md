@@ -76,7 +76,7 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Sophia: 
-  * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24 
+  * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/48
   * I created the page for users to be able to input the number of bombs they want to generate, reveal the bombs when game is over, added more UI updates such as sound and the retry button, cleaned code, created the "You Win" page, fixed the bug so that the flag count is always shown.
   * Estimated Person-Hours:<b> 6 hours
   * Actual Person-Hours:<b> 8 hours
@@ -90,6 +90,7 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/3
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/27
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/48
 
 **_Summary_:** <br />
 
