@@ -19,10 +19,10 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Estimated Person-Hours:<b>  
   * Actual Person-Hours:<b>  
 * Nikka:
-  * Tickets Worked On:
-  *
-  * Estimated Person-Hours:<b>  
-  * Actual Person-Hours:<b>  
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/19
+  * I created the settings.py file for game configuration, including loading assets, UI colors, grid sizing, and display settings. 
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b>  1 hour
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
   * I implemented the Grid class with Cell objects to build and display the board.
@@ -40,10 +40,11 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/20
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/19
 
 **_Summary_:** <br />
 
-**_Follow-Up Actions_:**<br />
+**_Follow-Up Actions_:** Next team meeting scheduled for Monday, September 01. <br />
 
 # Team Meeting 09.01
 **_Date_:** August 01, 2025 <br />
@@ -65,10 +66,10 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Estimated Person-Hours:<b>  
   * Actual Person-Hours:<b>  
 * Nikka:
-  * Tickets Worked On:
-  *
-  * Estimated Person-Hours:<b>  
-  * Actual Person-Hours:<b>  
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/27, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/3
+  * I created the "Game Over" page and implemented the map recursion feature so non-bomb adjacent cells are revealed on the grid. 
+  * Estimated Person-Hours:<b> 3 hours 
+  * Actual Person-Hours:<b>  3 hours 
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
   * In #29: I implemented flag functionality by allowing right-click to toggle a flag on a covered cell. The number of flags is limited to the total number of bombs and flagged cells cannot be covered until unflagged. In #38: I added a logic so that when the game ends, the bombs and flags are revealed appropriately. Correctly placed flags reveal bombs, while the incorrect flags are unflagged and display the "CellNoBomb" image.
@@ -85,7 +86,9 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/3
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/27
 
 **_Summary_:** <br />
 
-**_Follow-Up Actions_:**<br />
+**_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 4. <br />
