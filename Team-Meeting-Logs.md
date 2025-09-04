@@ -26,8 +26,8 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
   * I implemented the Grid class with Cell objects to build and display the board.
-  * Estimated Person-Hours:<b>  
-  * Actual Person-Hours:<b>  
+  * Estimated Person-Hours:<b> 2 Hours 
+  * Actual Person-Hours:<b> 1 Hour
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
   * I created the unique/random bomb generation for the game. When the game starts, the bombs will be placed randomly. In parallel, I also worked on the UI for this game, such as creating the front page. Once everyone had completed their code and tickets, I helped with the integration of everyone's code. <br/>
@@ -74,8 +74,8 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
   * In #29: I implemented flag functionality by allowing right-click to toggle a flag on a covered cell. The number of flags is limited to the total number of bombs and flagged cells cannot be covered until unflagged. In #38: I added a logic so that when the game ends, the bombs and flags are revealed appropriately. Correctly placed flags reveal bombs, while the incorrect flags are unflagged and display the "CellNoBomb" image.
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Estimated Person-Hours:<b> 3 Hours
+  * Actual Person-Hours:<b> 5 Hours
 * Sophia: 
   * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/48
   * First, I created the UI and the functionality for users to input the number of bombs they wanted to generate. This will give them the freedom to choose the difficulty of the game from 10 - 20 bombs.
