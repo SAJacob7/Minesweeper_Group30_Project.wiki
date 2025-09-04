@@ -8,10 +8,11 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On:
-  *
-  * Estimated Person-Hours:<b>  
-  * Actual Person-Hours:<b>  
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/20
+pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
+  * I implemented the Cell class to keep track of the generation of each Cell object and its properties. I also create temporary cell images for the initial implementation of the game.
+  * Estimated Person-Hours:<b> 2 hours
+  * Actual Person-Hours:<b>  2 hours
 * Kusuma: 
   * Tickets Worked On:
   *
@@ -37,6 +38,8 @@
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/20
 
 **_Summary_:** <br />
 
@@ -52,10 +55,10 @@
 **_Individual Contributions_:**  <br />
 
 * Anna: 
-  * Tickets Worked On:
-  *
-  * Estimated Person-Hours:<b>  
-  * Actual Person-Hours:<b>  
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
+  * I designed and created the final cell images for the game as well as the background image for the front page. I worked on the number generation for cells adjacent to the bombs. I also helped add UI components, such as the border around the grid, the column and row labels, and the flag and bomb counts.
+  * Estimated Person-Hours:<b> 5 hours
+  * Actual Person-Hours:<b>  7 hours
 * Kusuma: 
   * Tickets Worked On:
   *
@@ -67,7 +70,7 @@
   * Estimated Person-Hours:<b>  
   * Actual Person-Hours:<b>  
 * Nimra: 
-  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38. 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
   * In #29: I implemented flag functionality by allowing right-click to toggle a flag on a covered cell. The number of flags is limited to the total number of bombs and flagged cells cannot be covered until unflagged. In #38: I added a logic so that when the game ends, the bombs and flags are revealed appropriately. Correctly placed flags reveal bombs, while the incorrect flags are unflagged and display the "CellNoBomb" image.
 * Sophia: 
   * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24 
@@ -80,6 +83,8 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
 
 **_Summary_:** <br />
 
