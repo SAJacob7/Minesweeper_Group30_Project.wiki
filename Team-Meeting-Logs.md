@@ -7,9 +7,21 @@
 
 **_Tickets Assigned_:** <br />
 
-* Anna: 
+* Anna:
+  * Ticket Worked On:
+  *
+  * Estimated Person-Hours:<b>  
+  * Actual Person-Hours:<b>  
 * Kusuma: 
+  * Ticket Worked On:
+  *
+  * Estimated Person-Hours:<b>  
+  * Actual Person-Hours:<b>  
 * Nikka:
+ * Ticket Worked On:
+  *
+  * Estimated Person-Hours:<b>  
+  * Actual Person-Hours:<b>  
 * Nimra: 
   * Ticket Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
   * I implemented the Grid class with Cell objects to build and display the board.
