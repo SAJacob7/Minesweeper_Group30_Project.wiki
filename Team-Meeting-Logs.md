@@ -10,8 +10,8 @@
 * Anna: 
 * Kusuma: 
 * Nikka:
-* Nimra: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21. I implemented Grid class with Cell objects to build and display the board.
-* Sophia: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22. I created the unique/random bomb generation, while also working on the UI for this game, such as creating the front page. I also helped with integration of everyone's code once each person had finished their ticket. <br/>
+* Nimra: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21. I implemented the Grid class with Cell objects to build and display the board.
+* Sophia: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22. I created the unique/random bomb generation while also working on the UI for this game, such as creating the front page. I also helped with the integration of everyone's code once each person had finished their ticket. <br/>
 <b>Estimated Person-Hours<b>: 4 hours <br/>
 <b>Actual Person-Hours:<b> 4 hours
 <br/>
@@ -29,7 +29,7 @@
 **_Objective_:** Continue working on Project 1: Minesweeper System Development. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 
-**_Tickets Assigned:**  <br />
+**_Tickets Assigned_:**  <br />
 
 * Anna: 
 * Kusuma: 
