@@ -11,7 +11,7 @@
 * Kusuma: 
 * Nikka:
 * Nimra:
-* Sophia: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22. I created the unique/random bomb generation, while also working on the UI for this game, such as creating the front page. <br/>
+* Sophia: Worked on this ticket: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22. I created the unique/random bomb generation, while also working on the UI for this game, such as creating the front page. I also helped with integration of everyone's code once each person had finished their ticket. <br/>
 <b>Estimated Person-Hours<b>: 4 hours <br/>
 <b>Actual Person-Hours:<b> 4 hours
 <br/>
