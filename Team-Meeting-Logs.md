@@ -13,13 +13,13 @@
 * Nimra: 
   * Ticket Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/21
   * I implemented the Grid class with Cell objects to build and display the board.
-  * Estimated Person-Hours:<b>  <br/>
-  * Actual Person-Hours:<b>  <br/>
+  * Estimated Person-Hours:<b>  
+  * Actual Person-Hours:<b>  
 * Sophia: 
   * Ticket Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/22
   * I created the unique/random bomb generation while also working on the UI for this game, such as creating the front page. I also helped with the integration of everyone's code once each person had finished their ticket. <br/>
-  * Estimated Person-Hours:<b> 4 hours <br/>
-  * Actual Person-Hours:<b> 4 hours <br/>
+  * Estimated Person-Hours:<b> 4 hours
+  * Actual Person-Hours:<b> 4 hours
 <br/>
 
 **_Tickets Worked On_:** <br />
@@ -46,8 +46,8 @@
 * Sophia: 
   * Tickets Worked On https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24. 
   * I created the page for users to be able to input the number of bombs they want to generate, reveal the bombs when game is over, added more UI updates such as sound and the retry button, cleaned code, created the "You Win" page, fixed the bug so that the flag count is always shown.
-  * Estimated Person-Hours:<br> 6 hours <br/>
-  * Actual Person-Hours:<b> 8 hours <br/>
+  * Estimated Person-Hours:<b> 6 hours
+  * Actual Person-Hours:<b> 8 hours
 
 **_Tickets Worked On_:** <br />
 
