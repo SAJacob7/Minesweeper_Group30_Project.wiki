@@ -62,7 +62,7 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * Estimated Person-Hours:<b> 5 hours
   * Actual Person-Hours:<b>  7 hours
 * Kusuma: 
-  * Tickets Worked On:
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/28, https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-adding-retry-game
   *
   * Estimated Person-Hours:<b>  
   * Actual Person-Hours:<b>  
