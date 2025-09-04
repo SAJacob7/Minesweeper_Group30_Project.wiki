@@ -56,7 +56,7 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 
 * Anna: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
-  * I designed and created the final cell images for the game as well as the background image for the front page. I worked on the number generation for cells adjacent to the bombs. I also helped add UI components, such as the border around the grid, the column and row labels, and the flag and bomb counts.
+  * I designed and created the final cell images for the game as well as the background image for the front page. I worked on the number generation for cells adjacent to the bombs. I also helped add UI components, such as the border around the grid, the column and row labels, and the flag and bomb counts. Lastly, I did refactor and cleaned some code.
   * Estimated Person-Hours:<b> 5 hours
   * Actual Person-Hours:<b>  7 hours
 * Kusuma: 
