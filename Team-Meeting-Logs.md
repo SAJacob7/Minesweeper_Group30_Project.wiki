@@ -9,7 +9,6 @@
 
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/20
-pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
   * I implemented the Cell class to keep track of the generation of each Cell object and its properties. I also create temporary cell images for the initial implementation of the game.
   * Estimated Person-Hours:<b> 2 hours
   * Actual Person-Hours:<b>  2 hours
