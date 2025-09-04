@@ -13,7 +13,7 @@
   * Estimated Person-Hours:<b> 2 hours
   * Actual Person-Hours:<b>  2 hours
 * Kusuma: 
-  * Tickets Worked On:https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/18 (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-gameClass), Game Class Integration (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/ksuma-gameClassIntegration)
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/18 (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-gameClass), Game Class Integration (https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/ksuma-gameClassIntegration)
   * I implemented the board for the Minesweeper game. I created the layout for the board, added t he clicking feature, and also added additional UI elements. I also integrated all of the other function's into the Game Class code.
   * Estimated Person-Hours:<b> 2 Hours
   * Actual Person-Hours:<b> 5 Hours
