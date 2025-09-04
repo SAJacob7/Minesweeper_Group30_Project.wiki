@@ -41,6 +41,7 @@ pane=issue&itemId=127313130&issue=SAJacob7%7CMinesweeper_Group30_Project%7C46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/20
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/19
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/18 
 
 **_Summary_:** <br />
 
