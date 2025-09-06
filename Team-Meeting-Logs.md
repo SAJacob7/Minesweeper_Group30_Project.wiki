@@ -82,16 +82,51 @@
   * Actual Person-Hours:<b> 8 hours
 
 **_Tickets Worked On_:** <br />
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/29
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/38
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/34
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/24
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/3
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/27
-* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/48
+* 
 
 **_Summary_:** <br />
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 04. <br />
+
+# Team Meeting 09.06
+**_Date_:** September 06, 2025 <br />
+**_Time_:** 2:00-4:00 PM <br />
+**_Location_:** Discord Meeting  <br />
+**_Objective_:** Continue working on Project 1: Minesweeper System Development. <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On:
+  * <br/>
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b>  
+* Kusuma: 
+  * Tickets Worked On: 
+  * <br/>
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+* Nikka:
+  * Tickets Worked On: 
+  * <br/>
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b>  
+* Nimra: 
+  * Tickets Worked On: 
+  * <br/>
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+* Sophia: 
+  * Tickets Worked On:
+  * <br/>
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+<br/>
+
+**_Tickets Worked On_:** <br />
+*
+
+**_Summary_:** <br />
+
+**_Follow-Up Actions_:**  <br />
