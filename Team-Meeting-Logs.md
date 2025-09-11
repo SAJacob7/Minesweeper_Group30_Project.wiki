@@ -92,7 +92,7 @@
 
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
-  * I worked on the Data Flow section of the document. I collaborated with Kusuma for the diagram portion since she worked on the Components section. I also updated my parts of the ticket documentation with the correct effort estimation, as well as proofreading other sections (primarily the Component) and finalizing the format of the document.
+  * I worked on the Data Flow section of the document. I collaborated with Kusuma for the diagram portion since she worked on the Components section. I also updated my parts of the ticket documentation with the correct effort estimation, as well as proofreading other sections (primarily the Component) and finalizing the format of the document. I also refactored a bit of my code and added some comments.
   * Estimated Person-Hours:<b> 3 hours
   * Actual Person-Hours:<b> 4.5 hours
 * Kusuma: 
