@@ -118,7 +118,8 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 * Sophia: 
-  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
+  * <br/>
   * I worked on the Key Data Structures section of the document, while also helping proof read and set up the format of the document. I also did the Methodology section of the document and filled in my parts of the ticket documentation.
   * Estimated Person-Hours:<b> 3 hours
   * Actual Person-Hours:<b> 4.5 hours
