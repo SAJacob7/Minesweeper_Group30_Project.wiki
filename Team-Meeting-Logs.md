@@ -106,10 +106,10 @@
   * Estimated Person-Hours:<b> 3 hours 
   * Actual Person-Hours:<b> 4.5 hours 
 * Nimra: 
-  * Tickets Worked On: 
-  * <br/>
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
+  * I worked on the 'User Assumptions' section on the document by drafting an outline of game expectations, which then I then demonstrated/supported with carefully captured screenshots to illustrate the points made. I revised my sections of the ticket documentation with accurate effort estimates, while also proofreading other parts and finalizing the document format.
+  * Estimated Person-Hours:<b> 3 Hours
+  * Actual Person-Hours:<b> 4.5 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
   * I worked on the Key Data Structures section of the document, while also helping proof read and set up the format of the document. I also did the Methodology section of the document and filled in my parts of the ticket documentation.
