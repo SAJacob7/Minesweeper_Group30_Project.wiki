@@ -83,7 +83,7 @@
 
 # Team Meeting 09.06
 **_Date_:** September 06, 2025 <br />
-**_Time_:** 2:00-4:00 PM <br />
+**_Time_:** 2:00-4:30 PM <br />
 **_Location_:** Discord Meeting  <br />
 **_Objective_:** Continue working on Project 1: Minesweeper System Development. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
@@ -102,7 +102,7 @@
   * Actual Person-Hours:<b> 4.5 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
-  * I worked on adding all the tickets for the person-hours estimates and actual section. I also gathered the hours for additional person-hours from group meetings and helped with the part of Methodology section. 
+  * I worked on adding all the tickets for the person-hours estimates and actual section. I also gathered the hours for additional person-hours from group meetings and helped with part of Methodology section. 
   * Estimated Person-Hours:<b> 3 hours 
   * Actual Person-Hours:<b> 4.5 hours 
 * Nimra: 
