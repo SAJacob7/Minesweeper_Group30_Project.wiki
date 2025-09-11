@@ -59,7 +59,7 @@
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/46,  https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/25
   * I designed and created the final cell images for the game as well as the background image for the front page. I worked on the number generation for cells adjacent to the bombs. I also helped add UI components, such as the border around the grid, the column and row labels, and the flag and bomb counts. Lastly, I did refactor and cleaned some code.
   * Estimated Person-Hours:<b> 5 hours
-  * Actual Person-Hours:<b>  7 hours
+  * Actual Person-Hours:<b> 7 hours
 * Kusuma: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/28, https://github.com/SAJacob7/Minesweeper_Group30_Project/tree/kusuma-adding-retry-game
   * I designed and created the first click feature which ensured that the user's first click was a safe Click. I designed logic that would randomly generate the bombs after the user has clicked on a cell. The numbers would also get generated after the bombs were generated. Additionally, I ensured that no bomb was created/ generated in the cell where user clicked on. I integrated all of the recursive click changes and other UI components related to the game over screen into the Click First code. I also started the initial retry button screen to help with smooth user interface. Initially the correct number of bombs were not getting generated, I resolved this issue in this ticket. I also refactored/cleaned some code.
@@ -98,7 +98,7 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On:
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
   * <br/>
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>  
