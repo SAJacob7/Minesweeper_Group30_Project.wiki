@@ -100,13 +100,14 @@
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
   * <br/>
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>  
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 4.5 hours
 * Kusuma: 
-  * Tickets Worked On: 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
   * <br/>
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * I worked on the Components section of the document, helped with setting up data flow sections content, helped proof read and format document. I also updated my parts of the ticket documentation with the correct effort estimation.
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 4.5 hours
 * Nikka:
   * Tickets Worked On: 
   * <br/>
