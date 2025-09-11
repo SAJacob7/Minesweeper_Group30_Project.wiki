@@ -42,8 +42,6 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/19
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/18 
 
-**_Summary_:** <br />
-
 **_Follow-Up Actions_:** Next team meeting scheduled for Monday, September 01. <br />
 
 # Team Meeting 09.01
@@ -81,11 +79,6 @@
   * Estimated Person-Hours:<b> 6 hours
   * Actual Person-Hours:<b> 8 hours
 
-**_Tickets Worked On_:** <br />
-* 
-
-**_Summary_:** <br />
-
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 04. <br />
 
 # Team Meeting 09.06
@@ -108,10 +101,10 @@
   * Estimated Person-Hours:<b> 3 hours
   * Actual Person-Hours:<b> 4.5 hours
 * Nikka:
-  * Tickets Worked On: 
-  * <br/>
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>  
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/44, https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
+  * I worked on adding all the tickets for the person-hours estimates and actual section. I also gathered the hours for additional person-hours from group meetings and helped with the part of Methodology section. 
+  * Estimated Person-Hours:<b> 3 hours 
+  * Actual Person-Hours:<b> 4.5 hours 
 * Nimra: 
   * Tickets Worked On: 
   * <br/>
@@ -128,6 +121,4 @@
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/45
 
-**_Summary_:** <br />
-
-**_Follow-Up Actions_:**  <br />
+**_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 11. <br />
