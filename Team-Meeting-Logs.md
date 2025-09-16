@@ -148,7 +148,7 @@
   * Estimated Person-Hours:<b>
   * Actual Person-Hours:<b> 
 * Nimra: 
-  * Tickets Worked On: 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
   * I worked on refactoring and commenting the code, specifically the components/function that dealt with "Flags" in the game. When I was done with my part, I did some game testing, and helped commenting for leftover functions.
   * Estimated Person-Hours:<b> 1
   * Actual Person-Hours:<b> 2
