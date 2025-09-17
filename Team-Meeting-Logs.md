@@ -133,10 +133,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
+  * I worked on finishing some comments with the code that I worked on, which was the Cell class. I also helped fix some minor bug issues, for example, fixing the bug that quit the game when the user clicked outside the grid.
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b> 2 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 
@@ -150,8 +150,8 @@
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
   * I worked on refactoring and commenting the code, specifically the components/function that dealt with "Flags" in the game. When I was done with my part, I did some game testing, and helped commenting for leftover functions.
-  * Estimated Person-Hours:<b> 1
-  * Actual Person-Hours:<b> 2
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b> 2 hours
 * Sophia: 
   * Tickets Worked On:
   * 
