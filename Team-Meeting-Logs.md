@@ -138,10 +138,10 @@
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 2 hours
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
+  * I worked on refactoring the code and adding comments through out the Game class. After the completion of these tasks I assisted my teammates with other testing tasks.
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b> 2 hours 
 * Nikka:
   * Tickets Worked On:
   * 
