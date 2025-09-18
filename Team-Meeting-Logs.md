@@ -154,13 +154,13 @@
   * Actual Person-Hours:<b> 2 hours
 * Sophia: I worked on refactoring the code by splitting up the Cell and Grid class into two separate files. I also commented all the bomb generation code. I also tested the game and oversaw integration.
   * Tickets Worked On:
-  * 
+  * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 <br/>
 
 **_Tickets Worked On_:** <br />
-* 
+* https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
 * 
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 15 to demo our project. <br />
