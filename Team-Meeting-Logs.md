@@ -161,6 +161,5 @@
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
-* 
 
 **_Follow-Up Actions_:** Meet with our Scrum Master on Thursday, September 15 to demo our project. <br />
