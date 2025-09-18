@@ -152,7 +152,7 @@
   * I worked on refactoring and commenting the code, specifically the components/function that dealt with "Flags" in the game. When I was done with my part, I did some game testing, and helped commenting for leftover functions.
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 2 hours
-* Sophia: 
+* Sophia: I worked on refactoring the code by splitting up the Cell and Grid class into two separate files. I also commented all the bomb generation code. I also tested the game and oversaw integration.
   * Tickets Worked On:
   * 
   * Estimated Person-Hours:<b> 
