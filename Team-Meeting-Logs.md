@@ -143,10 +143,10 @@
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 2 hours 
 * Nikka:
-  * Tickets Worked On:
-  * 
-  * Estimated Person-Hours:<b>
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
+  * Commented the functions I created and assisted with game testing. 
+  * Estimated Person-Hours:<b> <1 hour
+  * Actual Person-Hours:<b> <1 hour
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Minesweeper_Group30_Project/issues/47
   * I worked on refactoring and commenting the code, specifically the components/function that dealt with "Flags" in the game. When I was done with my part, I did some game testing, and helped commenting for leftover functions.
